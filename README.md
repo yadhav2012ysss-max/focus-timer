@@ -35,4 +35,3 @@ A lightweight Focus Timer and Task Log web app built with pure Vanilla HTML, CSS
    python3 -m http.server 8000
    ```
 3. Open `http://localhost:8000` in your browser.
-4. 
